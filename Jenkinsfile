@@ -64,4 +64,3 @@ pipeline {
         failure { echo 'Pipeline failed: check the console output of the red stage.' }
     }
 }
-

@@ -68,7 +68,7 @@ public class Login extends javax.swing.JFrame {
 
         lbl_password.setText("Password");
 
-        btn_login.setText("Log In");
+        btn_login.setText("Sign in");
         btn_login.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btn_loginActionPerformed(evt);
